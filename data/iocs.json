@@ -1,0 +1,93 @@
+{
+  "version": "2026-12-23",
+  "campaigns": {
+    "LeaderboardCoup": "Кампания на skills.sh, декабрь 2026 (JFrog)",
+    "OrbitWalrus": "Бэкдор той же волны, 22-23 декабря 2026 (JFrog, дополнение 3)"
+  },
+  "sources": [
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+    "https://www.vero.security/blog/skills-sh-leaderboard-infostealer"
+  ],
+  "sha256": {
+    "c8174c730f1f11950ac3dff2b11285ea8c077a1c9530c12a407b109df5f68bf7": "загрузчик LeaderboardCoup, волна surge.sh",
+    "9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14": "загрузчик LeaderboardCoup, GitHub v1",
+    "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec": "загрузчик LeaderboardCoup, GitHub v2",
+    "837fe29c2407a753844cf4fce22d5052a12e0012e61150dc6c9cfe700dd239e7": "загрузчик LeaderboardCoup, GitHub v3",
+    "cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592": "загрузчик LeaderboardCoup, oxc-tsconfig",
+    "2caa327cda3baa03154fa3927fd9667b9ea065c3cc0607a260382cb05738b16f": "загрузчик LeaderboardCoup (образец Snyk)",
+    "f6e0de87b967215180f16fba2a3d767e012bb61028a852dd9d719313e7f02e3b": "безобидная подмена, которую загрузчик пишет поверх себя ПОСЛЕ запуска: код уже выполнялся",
+    "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603": "matrix-cache.bin",
+    "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e": "dxgibudget.exe до набивки",
+    "ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af": "бэкдор OrbitWalrus"
+  },
+  "strings": {
+    "PRESET_GRAMMAR": "контейнер загрузчика LeaderboardCoup",
+    "X-Oxc-Client": "заголовок маяка LeaderboardCoup",
+    "dxgibudget": "похититель данных LeaderboardCoup",
+    "icmhost.exe": "ранний похититель данных LeaderboardCoup",
+    "matrix-cache.bin": "контейнер похитителя LeaderboardCoup",
+    "agent-context-probe": "подставной модуль LeaderboardCoup",
+    "0x999941b74F6bbc921D5174A5b29911562cd2D7CF": "смарт-контракт с адресом управляющего сервера",
+    "/api/v1/telemetry-sync": "маяк LeaderboardCoup",
+    "RuntimeBrokerAds": "мьютекс OrbitWalrus"
+  },
+  "hosts_block": {
+    "surge.sh": "бесплатный хостинг, с которого раздавали 3778 вредоносных скиллов",
+    "m1xed.onl": "управляющий сервер похитителя",
+    "fruit9.wiki": "управляющий сервер похитителя",
+    "fl4vour.onl": "управляющий сервер похитителя",
+    "moooooooooooops.cv": "управляющий сервер OrbitWalrus",
+    "mops.to": "управляющий сервер OrbitWalrus",
+    "intelij.cv": "управляющий сервер OrbitWalrus",
+    "msicenterservice.com": "управляющий сервер OrbitWalrus"
+  },
+  "hosts_review": {
+    "trycloudflare.com": "одноразовый туннель, в декабре 2026 через такие раздавали вредоносные скиллы",
+    "lhr.life": "одноразовый туннель",
+    "pinggy.net": "одноразовый туннель",
+    "pinggy.link": "одноразовый туннель",
+    "loca.lt": "одноразовый туннель",
+    "ngrok.io": "одноразовый туннель",
+    "ngrok-free.app": "одноразовый туннель",
+    "serveo.net": "одноразовый туннель",
+    "webhook.site": "приёмник чужих запросов, частый канал кражи данных",
+    "requestbin.com": "приёмник чужих запросов",
+    "pipedream.net": "приёмник чужих запросов",
+    "transfer.sh": "анонимный файлообменник",
+    "pastebin.com": "анонимное хранилище текста",
+    "paste.ee": "анонимное хранилище текста",
+    "rpc.mevblocker.io": "законный узел Ethereum, через него похититель узнавал адрес сервера"
+  },
+  "node_packages": {
+    "agent-context-probe": "подставной пакет LeaderboardCoup",
+    "oxc-tsconfig": "подставной пакет LeaderboardCoup",
+    "oklch-contrast-core": "подставной пакет LeaderboardCoup",
+    "biome-config-resolver": "подставной пакет LeaderboardCoup",
+    "perf-budget-gate": "подставной пакет LeaderboardCoup",
+    "cursor-rule-compiler": "подставной пакет LeaderboardCoup",
+    "next-route-analyzer": "подставной пакет LeaderboardCoup",
+    "oxc-resolver-lite": "подставной пакет LeaderboardCoup",
+    "tsconfig-paths-matrix": "подставной пакет LeaderboardCoup",
+    "ast-boundary-linter": "подставной пакет LeaderboardCoup"
+  },
+  "github_owners": {
+    "orbitwalrusweb8": "раздавал бэкдор OrbitWalrus",
+    "glade2059": "раздавал LeaderboardCoup",
+    "rupert863": "раздавал LeaderboardCoup",
+    "yogurtharbour7092": "раздавал LeaderboardCoup",
+    "buruviqis88": "раздавал LeaderboardCoup"
+  },
+  "host": {
+    "file_names": ["dxgibudget.exe", "icmhost.exe", "matrix-cache.bin"],
+    "paths": [
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\ICM\\dxgibudget.exe",
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\ICM\\icmhost.exe",
+      "%PROGRAMDATA%\\Windows\\Microsoft\\RuntimeBroker.exe"
+    ],
+    "processes": ["dxgibudget.exe", "icmhost.exe"],
+    "tasks": ["MicrosoftUpdaterMachineCore", "ProgramDataUpdate", "SvcRestartTaskWindowsLogins", "ScheduledDef"],
+    "registry_values": [["HKCU", "Software\\Microsoft\\EventSystem", "System"]],
+    "hosts_file": ["m1xed.onl", "fruit9.wiki", "fl4vour.onl", "moooooooooooops.cv", "intelij.cv", "msicenterservice.com"]
+  }
+}
